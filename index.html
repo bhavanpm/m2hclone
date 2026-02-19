@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title> 
+<style>
+   
+      ul{
+   list-style-type: none;
+   margin: 0;
+   padding: 0;
+      }
+      ul li a {
+  display: block;
+  color: #f1f5f9;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+
+   }
+   ul li a {
+  color: #2563eb;
+}
+
+   ul li a:hover {
+      color: #3dbdf8;
+   }
+  
+   h1{
+      color: rgb(38, 29, 29);
+      font-size: 300%;
+      text-align: left;
+   }
+   p {
+      color:rosybrown;
+      text-align: left;
+      font-size: 150%;
+   }
+   .about-img {
+    float: right;
+    width: 40%;
+   }
+   .navbar{
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 50px;
+      background: whitesmoke;
+   }
+   .logo img{
+      height: 60px;
+   }
+   .menu {
+      display: flex;
+      list-style: none;
+      gap: 40px;
+      
+   }
+  .slider{
+   width: 100%;
+   height: 800px;
+   overflow: hidden;
+   margin-top: 40px;
+   align-items: center;
+   
+}
+
+.slides{
+   display: flex;
+   width: 200%;
+   animation: slide 6s infinite;
+}
+
+.slides img{
+   width: 50%;
+   height: 300px;
+   object-fit: contain;
+}
+.product-btn{
+    padding: 12px 30px;
+    border: 1px solid #000;
+    border-radius: 30px;
+    background: transparent;
+    font-weight: 500;
+}
+
+.product-btn:hover{
+    background-color: black;
+    color: white;
+}
+.h1 {
+   text-align: center;
+
+}
+.para1{
+   text-align: center;
+}
+.container2 {
+   display: flex;
+   gap: 140px;
+}
+.box {
+   border: 2px black;
+   padding: 15px;
+   width: 300px;
+   background-color: #f2f2f2;
+   border-radius: 10px;
+   text-align: center;
+}
+.box:hover {
+   background-color: #808080;
+}
+.we {
+font-size: large ;
+}
+.job {
+   height: 100vh;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   padding: 50px;
+   color: white;
+   background: -moz-linear-gradient(135deg,#6a0dad,#ff3cac);
+}
+.job-text{
+   width: 50%;
+
+}
+.job-text h5 {
+   font-size: 40px;
+   margin-bottom: 20px;
+   color: #000;
+}
+.job-text p{
+   font-size: 18px;
+   margin: 30px;
+}
+.btn {
+   padding: 12px 30px;
+   border: 2px solid rgb(112, 104, 104);
+   background: repeating-linear-gradient();
+   color: rgb(69, 65, 65);
+   border-radius: 25px;
+   font-size: 18px;
+   cursor: pointer;
+}
+.btn:hover{
+   background: white;
+   color: #6a0dad;
+}
+.job-image img{
+width: 400px;
+}
+.m2h h2{
+   text-align: center;
+}
+.m2h p{
+   text-align: center;
+   font-size: medium;
+}
+.in h4{
+   text-align: center;
+}
+.in{
+
+}
+.in-g{
+   display: grid;
+   grid-template-columns: repeat(3,270px);
+   gap:100px;
+   justify-content: center;
+   margin-top: 30px;
+}
+.in lod{
+   text-align: center;
+}
+
+</style>
+</head>
+ <body>
+   <!-- navbar start -->
+    <nav class="navbar">
+   <div class="logo">
+    <img src="m2h-infotech-logo.jpg" alt="M2H Infotech LLP">
+   </div>
+    <ul class="menu">
+      <li><a href="#Home.asp">Home</a></li>
+      <li><a href="#Services">Services</a></li>
+      <li><a href="#Products.asp">Products</a></li>
+      <li><a href="#Life At M2H.asp">Life At M2H</a></li>
+      <li><a href="#Career.asp">Career</a></li>
+    </ul>
+   <div class="contact">
+      <a href="#">contact</a>
+   </div>
+   </nav>
+   <!-- navbar stop -->
+    <div class="container">
+   <b class="navbar-brand" href="#">
+      <img src="technology.jpg" alt="M2H Infotech LLP" class="about-img">
+   </b>
+   <h1>Solution Oriented<br>Innovators<img src="lines.jpg"></h1>
+   
+   <P>We provide best solutions for your business. To add value for <br>our customers by anticipating and identifying their needs and<br>providing cost-effective solutions through excellent and<br>efficient service.</P><br><br><br><br><br><br><br><br><br>
+   
+   <div class="container1">
+   <p>
+      We are proud to be be<br>integrates in:
+   </p>
+   <img src="unb.jpg" alt="unb" height="200" width="200">
+   <img src="kvn.jpg" alt="kvn" height="200" width="200">
+   <img src="thai.jpg" alt="team thai" height="200" width="200">
+   <img src="starcare.jpg" alt="starcare" height="200" width="200">
+
+  
+   </div><br><br>
+   
+      <div class="slider">
+   <div class="slides" id="slides">
+      <img src="officekithr-in-gitex.jpg" alt="slide1">
+      <img src="cio-review.jpg" alt="slide2">
+   </div>
+</div>
+
+   <script>
+   let index = 0;
+   const slides = document.getElementById('slides');
+
+   setInterval(() => {
+      index = (index + 1) % 2;
+      slides.style.transform = `translateX(-${index * 50}%)`;
+   }, 2000);
+</script><br><br><br>
+<h2><img src="lines.jpg">The best of Best from the right thinkers,<br>doers and visionaries,To create the<br>ideas that ignite!</h2><br>
+<p>Technology –one of the prominent factor present in everything we<br>do, a tool that enormously improve the quality of living.<br><br>
+
+The huge transformation in technology in the recent years leads to a<br>great shift in digital era and that make us follow the new IT trends.<br><br>
+
+There is a rapid shifting and changing happening in the society as we<br>could create wonders in the daily life. Reshaping daily life makes the<br>brilliant benefit of present day technology. Reimagining what is<br>possible to the core level is the primary thought that we process.<br><br>
+
+</p>
+<a href="#" class="Product-buttn">Our products</a>
+<h2 class="h1">Why M2H Infotech?</h2>
+<p class="para1">To add value for our customers by anticipating and identifying their<br>
+needs and providing cost-effective solutions through excellent and efficient service.</p><br>
+
+<div class="container2">
+<div class="box">
+   <h3>Passionate Team</h3>
+   <p class="we">M2H infotech provides the best software outsourcing by the passionate team who strictly adheres to the quality of the software.<br><br>
+      We assure proper customization that fulfills the idea of customers.</p>
+</div>
+<div class="box">
+   <h3>Access to Knowledge</h3>
+   <p class="we">Software development is one of the prime jobs that require enough access to new technology.<br><br>
+      M2H had the core team who are expertise in new technologies up to date.
+</p></div>
+<div class="box">
+   <h3>Quality of Over Costs</h3>
+   <p class="we">Quality is the prior factor of any product and it is the same in case of software.<br><br>
+      The products that we outsource assure its brand quality even after the customization as per the requirements of clients.</p>
+</div>
+</div>
+<section class="job">
+   <div class="job-text">
+      <h5>At M2H Infotech, we grow our employees into extraordinary individuals by<br>
+creating new ideas in in human transformation.</h5><br><br>
+<p>To build a successful organization, there should be new skilled people to create new forms of growth and innovations. To provide an environment that challenges our employees to learn, grow and prosper in an atmosphere of respect and recognition.<br><br>
+
+To be a solid corporate citizen that encourage community<br>involvement among its employees and retirees.<br><br>
+</p><br><br>
+<button class="btn">Join Us</button>
+   </div>
+   <div class="job-image">
+      <img src="job.svg" alt="illustration">
+</section>
+<div class="m2h">
+<h2>Life @ M2H Infotech</h2>
+<p> At M2H Infotech, we grow our employees into extraordinary individuals by<br>
+creating new ideas in human transformation</p>
+</div>
+<section class="in">
+      <h4>Follow us on Instagram</h4>
+   <div class="in-g">
+      <a href="#">
+         <img src="img1.jpg">
+      </a>
+       <a href="#">
+         <img src="img2.jpg">
+      </a> 
+      <a href="#">
+         <img src="img3.jpg">
+      </a>
+       <a href="#">
+         <img src="img4.jpg">
+      </a>
+       <a href="#">
+         <img src="img5.jpg">
+      </a>
+       <a href="#">
+         <img src="img6.jpg">
+      </a>
+   </div><br><br>
+   <button class="lod">Load More</button>
+
+</section>
+
+
+</body>
+ </html>
