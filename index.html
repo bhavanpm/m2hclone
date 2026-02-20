@@ -159,22 +159,49 @@ width: 400px;
    text-align: center;
    font-size: medium;
 }
-.in h4{
+.follow {
    text-align: center;
 }
-.in{
 
+
+
+.grid{
+              display: grid;
+              grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+              gap: 15px;
+              padding: 20px;
+              max-width: 900px;
+              margin: auto;
+             }
+
+.grid img{
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: 0.3s;
 }
-.in-g{
-   display: grid;
-   grid-template-columns: repeat(3,270px);
-   gap:100px;
-   justify-content: center;
-   margin-top: 30px;
+
+.grid img:hover{
+  transform: scale(1.05);
 }
-.in lod{
-   text-align: center;
+
+.btnn{
+    width: 150px;         
+    height: 45px;          
+    font-size: 15px;
+    border-radius: 20px;
+    border: 2px solid black;
+    background-color: rgb(228, 228, 228);
+    cursor: pointer;
 }
+
+
+.btnn:hover{
+    background-color: rgb(104, 101, 101);
+        }
+
+
 
 </style>
 </head>
@@ -280,32 +307,20 @@ To be a solid corporate citizen that encourage community<br>involvement among it
 <p> At M2H Infotech, we grow our employees into extraordinary individuals by<br>
 creating new ideas in human transformation</p>
 </div>
-<section class="in">
-      <h4>Follow us on Instagram</h4>
-   <div class="in-g">
-      <a href="#">
-         <img src="img1.jpg">
-      </a>
-       <a href="#">
-         <img src="img2.jpg">
-      </a> 
-      <a href="#">
-         <img src="img3.jpg">
-      </a>
-       <a href="#">
-         <img src="img4.jpg">
-      </a>
-       <a href="#">
-         <img src="img5.jpg">
-      </a>
-       <a href="#">
-         <img src="img6.jpg">
-      </a>
-   </div><br><br>
-   <button class="lod">Load More</button>
+<h3 class="follow">Follow Us On Instagram</h3>
+<div class="grid" id="grid">
+    <img src="img1.jpg" alt="img1">
+     <img src="img2.jpg" alt="img2">
+      <img src="img3.jpg" alt="img3">
+       <img src="img4.jpg" alt="img4">
+        <img src="img5.jpg" alt="img5">
+        <img src="img6.jpg" alt="img6">
+        <img src="img7.jpg" alt="img7">
+        <img src="img8.jpg" alt="img8"><br><br><br>
+<button class="btnn">Load More</button><br><br><br>
+    
 
-</section>
-
+  
 
 </body>
  </html>
