@@ -13,11 +13,11 @@
       }
       ul li a {
   display: block;
-  color: #f1f5f9;
+  color: #f4f5f5;
   text-align: center;
   padding: 14px 16px;
   text-decoration: none;
-
+  
    }
    ul li a {
   color: #2563eb;
@@ -33,7 +33,7 @@
       text-align: left;
    }
    p {
-      color:rosybrown;
+      color:rgb(26, 21, 21);
       text-align: left;
       font-size: 150%;
    }
@@ -46,7 +46,7 @@
       align-items: center;
       justify-content: space-between;
       padding: 20px 50px;
-      background: whitesmoke;
+      background: rgb(247, 247, 247);
    }
    .logo img{
       height: 60px;
@@ -56,6 +56,19 @@
       list-style: none;
       gap: 40px;
       
+   }
+   .contact{
+       background-color: #ebe7e5;   
+    color: white;
+    padding: 12px 40px;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+   .contact:hover{
+      background-color: #3dbdf8;
    }
   .slider{
    width: 100%;
@@ -185,22 +198,102 @@ width: 400px;
 .grid img:hover{
   transform: scale(1.05);
 }
+.load-container{
+    text-align: center;
+    margin: 40px 0;
+}
 
-.btnn{
-    width: 150px;         
-    height: 45px;          
-    font-size: 15px;
-    border-radius: 20px;
-    border: 2px solid black;
-    background-color: rgb(228, 228, 228);
+.load-btn{
+    background-color: #4a90e2;   
+    color: white;
+    padding: 12px 40px;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px;
     cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.load-btn:hover{
+    background-color: #357abd;   
+}
+.footer{
+    background-color: #f4f4f4;
+    padding: 30px 60px;
+    font-family: Arial, sans-serif;
+    color: #555;
 }
 
 
-.btnn:hover{
-    background-color: rgb(104, 101, 101);
-        }
+.footer-top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+}
 
+.contact-item{
+    font-size: 18px;
+}
+
+.country{
+    font-weight: bold;
+    margin-right: 5px;
+}
+
+.usa{ color: red; }
+.uae{ color: green; }
+.india{ color: orange; }
+
+.email{
+    font-weight: 500;
+}
+
+
+.footer-box{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #ddd;
+    padding: 40px;
+}
+
+.footer-column{
+    flex: 1;
+    text-align: center;
+}
+
+.footer-column h2{
+    font-size: 28px;
+    color: #607d8b;
+}
+
+.locate{
+    color: orange;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.locate:hover{
+    text-decoration: underline;
+}
+
+/* Social */
+.social a{
+    margin: 0 15px;
+    font-size: 22px;
+    text-decoration: none;
+    color: #ff6f00;
+}
+
+
+.copyright{
+    margin-top: 30px;
+    font-size: 18px;
+    color: #607d8b;
+}
 
 
 </style>
@@ -317,7 +410,65 @@ creating new ideas in human transformation</p>
         <img src="img6.jpg" alt="img6">
         <img src="img7.jpg" alt="img7">
         <img src="img8.jpg" alt="img8"><br><br><br>
-<button class="btnn">Load More</button><br><br><br>
+    </div>
+    
+      <div class="load-container">
+    <button class="load-btn">Load more</button>
+</div>
+    <footer class="footer">
+
+    
+    <div class="footer-top">
+        <div class="contact-item">
+            <span class="country usa">USA</span> +1(626)5456131
+        </div>
+
+        <div class="contact-item">
+            <span class="country uae">UAE</span> +971 5519 97892
+        </div>
+
+        <div class="contact-item">
+            <span class="country india">IN</span> +91 495 2998279
+        </div>
+
+        <div class="contact-item email">
+            info@m2hinfotech.com
+        </div>
+    </div>
+
+
+    <div class="footer-box">
+
+        <div class="footer-column">
+            <h2>Contact Us</h2>
+        </div>
+
+        <div class="footer-column">
+            <p>
+                Ground Floor, Cyber Park<br>
+                Calicut - 673 016
+            </p>
+        </div>
+
+        <div class="footer-column">
+            <p>+91 88912 13016</p>
+            <a href="#" class="locate">Locate Us</a>
+        </div>
+
+        <div class="footer-column social">
+            <a href="#">f</a>
+            <a href="#">t</a>
+            <a href="#">in</a>
+        </div>
+
+    </div>
+
+    <!-- Copyright -->
+    <div class="copyright">
+        © 2020 M2H Infotech LLP. All rights reserved.
+    </div>
+
+</footer>
     
 
   
